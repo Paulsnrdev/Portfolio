@@ -23,6 +23,24 @@ const PROJECTS = [
     featured: true
   },
   {
+    slug: "cansourz-rentals",
+    name: "CanSourz Rentals",
+    tagline: "Event rental storefront, booking engine, and inventory CMS for an Ottawa rental company",
+    problem: "An event rental business needed customers to browse inventory, pick dates, and request rentals online, while staff managed stock, approvals, and deposit invoices from one place.",
+    role: "Full-stack developer (collaborator)",
+    stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "shadcn/ui", "MongoDB", "Mongoose", "Auth.js", "Resend", "Vercel Blob"],
+    features: [
+      "Date-first booking with live stock availability and promo codes",
+      "Admin portal for inventory, approvals, returns, damage tracking, and reports",
+      "Approval emails with deposit invoices, plus QuickBooks Online invoicing",
+      "Google reviews, structured data, and security headers"
+    ],
+    live: "https://www.cansourz.com",
+    repo: "",
+    categories: ["Full-Stack", "E-commerce"],
+    featured: true
+  },
+  {
     slug: "cronvend",
     name: "CronVend",
     tagline: "Automated email sequences that recover lost e-commerce revenue",
@@ -246,24 +264,6 @@ const PROJECTS = [
     live: "https://security-scanner-tester.vercel.app",
     repo: "https://github.com/Paulsnrdev/security-scanner-web",
     categories: ["Security", "Developer Tools", "Full Stack", "Next.js"],
-    featured: true
-  },
-  {
-    slug: "cansourz-rentals",
-    name: "CanSourz Rentals",
-    tagline: "Event rental storefront, booking engine, and inventory CMS for an Ottawa rental company",
-    problem: "An event rental business needed customers to browse inventory, pick dates, and request rentals online, while staff managed stock, approvals, and deposit invoices from one place.",
-    role: "Full-stack developer (collaborator)",
-    stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "shadcn/ui", "MongoDB", "Mongoose", "Auth.js", "Resend", "Vercel Blob"],
-    features: [
-      "Date-first booking with live stock availability and promo codes",
-      "Admin portal for inventory, approvals, returns, damage tracking, and reports",
-      "Approval emails with deposit invoices, plus QuickBooks Online invoicing",
-      "Google reviews, structured data, and security headers"
-    ],
-    live: "https://www.cansourz.com",
-    repo: "",
-    categories: ["Full-Stack", "E-commerce"],
     featured: true
   }
 ];
