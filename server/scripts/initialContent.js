@@ -18,7 +18,7 @@ const INITIAL_CONTENT = {
     terminalLines: [
       'Ajibade Paul Oluwasegun',
       'Next.js · React · Node.js · PostgreSQL',
-      'Building StoreHike, CronVend\nFounder @ CHUNKZ'
+      'Building StoreHike, CanSourz, CronVend\nFounder @ CHUNKZ'
     ]
   },
   expertise: {
