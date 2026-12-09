@@ -264,7 +264,7 @@ const PROJECTS = [
     live: "https://www.cansourz.com",
     repo: "",
     categories: ["Full-Stack", "E-commerce"],
-    featured: false
+    featured: true
   }
 ];
 
