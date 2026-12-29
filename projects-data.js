@@ -41,6 +41,24 @@ const PROJECTS = [
     featured: true
   },
   {
+    slug: "cronticket",
+    name: "CronTicket",
+    tagline: "Event discovery and ticketing platform for Nigeria and West Africa",
+    problem: "Event organizers and attendees in West Africa needed a reliable end-to-end ticketing platform with local payments, temporary ticket holds, QR/PDF tickets, and fast door check-in.",
+    role: "Sole developer",
+    stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "Drizzle ORM", "PostgreSQL", "Upstash Redis", "Better Auth", "Paystack", "Cloudinary", "Resend"],
+    features: [
+      "Event discovery with search, category filters, 10-minute Redis ticket holds, and Paystack checkout",
+      "QR/PDF ticket generation, email delivery, ticket transfers, and policy-based refunds",
+      "Organizer dashboard with presale/promo codes, analytics, CSV exports, payouts, and phone door scanner",
+      "Admin portal for event and organizer verification, refunds, payouts, and audit logs"
+    ],
+    live: "https://cronticket.vercel.app",
+    repo: "https://github.com/Paulsnrdev/CronTicket",
+    categories: ["Full-Stack", "SaaS", "E-commerce"],
+    featured: true
+  },
+  {
     slug: "cronvend",
     name: "CronVend",
     tagline: "Automated email sequences that recover lost e-commerce revenue",
@@ -264,24 +282,6 @@ const PROJECTS = [
     live: "https://security-scanner-tester.vercel.app",
     repo: "https://github.com/Paulsnrdev/security-scanner-web",
     categories: ["Security", "Developer Tools", "Full Stack", "Next.js"],
-    featured: true
-  },
-  {
-    slug: "cronticket",
-    name: "CronTicket",
-    tagline: "Event discovery and ticketing platform for Nigeria and West Africa",
-    problem: "Event organizers and attendees in West Africa needed a reliable end-to-end ticketing platform with local payments, temporary ticket holds, QR/PDF tickets, and fast door check-in.",
-    role: "Sole developer",
-    stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "Drizzle ORM", "PostgreSQL", "Upstash Redis", "Better Auth", "Paystack", "Cloudinary", "Resend"],
-    features: [
-      "Event discovery with search, category filters, 10-minute Redis ticket holds, and Paystack checkout",
-      "QR/PDF ticket generation, email delivery, ticket transfers, and policy-based refunds",
-      "Organizer dashboard with presale/promo codes, analytics, CSV exports, payouts, and phone door scanner",
-      "Admin portal for event and organizer verification, refunds, payouts, and audit logs"
-    ],
-    live: "https://cronticket.vercel.app",
-    repo: "https://github.com/Paulsnrdev/CronTicket",
-    categories: ["Full-Stack", "SaaS", "E-commerce"],
     featured: true
   }
 ];
